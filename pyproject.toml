@@ -1,5 +1,5 @@
 [project]
-name = "mcp-shell-server"
+name = "iflow-mcp_mcp-shell-server"
 description = "MCP Shell Server - Execute shell commands via MCP protocol"
 authors = [
     { name = "tumf" }
